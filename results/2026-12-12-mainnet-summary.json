@@ -1,0 +1,418 @@
+{
+  "network": "bitcoin-mainnet",
+  "snapshot_block": 979806,
+  "snapshot_block_hash": "00000000000000000000f04b7a582e4f32fb887f7c457318675090522540e8f7",
+  "snapshot_utc": "2026-12-12T11:41:58Z",
+  "min_balance_sats": 200000,
+  "min_balance_btc": 0.002,
+  "whale_threshold_btc": 1000,
+  "contains_plaintext_addresses": false,
+  "dual_metrics": {
+    "full_exposed_set": {
+      "addresses": 2441274,
+      "balance_sats": 642309835534553,
+      "balance_btc": 6423098.35534553,
+      "utxo_count": 52209486,
+      "mean_btc": 2.631044,
+      "median_btc": 0.013468,
+      "median_sats": 1346786
+    },
+    "whales_and_custody_ge_1000_btc": {
+      "addresses": 584,
+      "address_share_pct": 0.0239,
+      "balance_sats": 284611087799714,
+      "balance_btc": 2846110.87799714,
+      "btc_share_pct": 44.3106,
+      "mean_btc": 4873.4775
+    },
+    "everyday_exposed_lt_1000_btc": {
+      "addresses": 2440690,
+      "address_share_pct": 99.9761,
+      "balance_sats": 357698747734839,
+      "balance_btc": 3576987.47734839,
+      "btc_share_pct": 55.6894,
+      "mean_btc": 1.465564,
+      "median_btc": 0.013456,
+      "median_sats": 1345570
+    },
+    "bare_multisig_non_canonical": {
+      "outputs": 586,
+      "balance_sats": 3936766667,
+      "balance_btc": 39.36766667,
+      "note": "Raw M-of-N bare multisig scripts lack a single canonical address encoding."
+    },
+    "canonical_single_address_set": {
+      "addresses": 2440688,
+      "balance_sats": 642305898767886,
+      "balance_btc": 6423058.98767886,
+      "everyday_addresses_lt_1000_btc": 2440104,
+      "everyday_balance_btc": 3576948.10968172,
+      "whale_addresses_ge_1000_btc": 584,
+      "whale_balance_btc": 2846110.87799714
+    }
+  },
+  "exposure_mechanism": {
+    "full_spent_reveal_addresses": 2084284,
+    "full_spent_reveal_btc": 4596654.10648564,
+    "full_spent_reveal_btc_share_pct": 71.5644,
+    "full_unspent_direct_key_addresses": 356990,
+    "full_unspent_direct_key_btc": 1826444.24885989,
+    "full_unspent_direct_key_btc_share_pct": 28.4356,
+    "everyday_spent_reveal_addresses": 2083710,
+    "everyday_spent_reveal_btc": 1767867.81023848,
+    "everyday_unspent_direct_key_addresses": 356980,
+    "everyday_unspent_direct_key_btc": 1809119.66710991,
+    "note": "Unspent direct-key exposure comprises P2PK and unspent P2TR (bc1p) outputs where the public key is encoded directly in the locking script prior to any spend."
+  },
+  "script_types": [
+    {
+      "script_type": "witness_v0_keyhash",
+      "label": "P2WPKH",
+      "addresses": 895953,
+      "address_share_pct": 36.7002,
+      "balance_btc": 2160374.34072812,
+      "btc_share_pct": 33.6345,
+      "whale_addresses_ge_1000_btc": 227,
+      "whale_btc": 1161820.65849087,
+      "everyday_addresses_lt_1000_btc": 895726,
+      "everyday_btc": 998553.68223725,
+      "ever_spent_addresses": 895953,
+      "unspent_exposed_addresses": 0
+    },
+    {
+      "script_type": "pubkey",
+      "label": "P2PK",
+      "addresses": 35536,
+      "address_share_pct": 1.4556,
+      "balance_btc": 1694118.47299677,
+      "btc_share_pct": 26.3754,
+      "whale_addresses_ge_1000_btc": 1,
+      "whale_btc": 3233.17,
+      "everyday_addresses_lt_1000_btc": 35535,
+      "everyday_btc": 1690885.30299677,
+      "ever_spent_addresses": 115,
+      "unspent_exposed_addresses": 35421
+    },
+    {
+      "script_type": "pubkeyhash",
+      "label": "P2PKH",
+      "addresses": 848015,
+      "address_share_pct": 34.7366,
+      "balance_btc": 977758.99344288,
+      "btc_share_pct": 15.2225,
+      "whale_addresses_ge_1000_btc": 160,
+      "whale_btc": 518941.16362998,
+      "everyday_addresses_lt_1000_btc": 847855,
+      "everyday_btc": 458817.8298129,
+      "ever_spent_addresses": 848015,
+      "unspent_exposed_addresses": 0
+    },
+    {
+      "script_type": "witness_v0_scripthash",
+      "label": "P2WSH",
+      "addresses": 21478,
+      "address_share_pct": 0.8798,
+      "balance_btc": 767406.69313013,
+      "btc_share_pct": 11.9476,
+      "whale_addresses_ge_1000_btc": 74,
+      "whale_btc": 704043.00944398,
+      "everyday_addresses_lt_1000_btc": 21404,
+      "everyday_btc": 63363.68368615,
+      "ever_spent_addresses": 21478,
+      "unspent_exposed_addresses": 0
+    },
+    {
+      "script_type": "scripthash",
+      "label": "P2SH",
+      "addresses": 199039,
+      "address_share_pct": 8.1531,
+      "balance_btc": 649776.53683663,
+      "btc_share_pct": 10.1162,
+      "whale_addresses_ge_1000_btc": 108,
+      "whale_btc": 426849.27260304,
+      "everyday_addresses_lt_1000_btc": 198931,
+      "everyday_btc": 222927.26423359,
+      "ever_spent_addresses": 199039,
+      "unspent_exposed_addresses": 0
+    },
+    {
+      "script_type": "witness_v1_taproot",
+      "label": "P2TR",
+      "addresses": 440667,
+      "address_share_pct": 18.0507,
+      "balance_btc": 173623.95054433,
+      "btc_share_pct": 2.7031,
+      "whale_addresses_ge_1000_btc": 14,
+      "whale_btc": 31223.60382927,
+      "everyday_addresses_lt_1000_btc": 440653,
+      "everyday_btc": 142400.34671506,
+      "ever_spent_addresses": 119191,
+      "unspent_exposed_addresses": 321476
+    },
+    {
+      "script_type": "multisig",
+      "label": "Bare Multisig",
+      "addresses": 586,
+      "address_share_pct": 0.024,
+      "balance_btc": 39.36766667,
+      "btc_share_pct": 0.0006,
+      "whale_addresses_ge_1000_btc": 0,
+      "whale_btc": 0.0,
+      "everyday_addresses_lt_1000_btc": 586,
+      "everyday_btc": 39.36766667,
+      "ever_spent_addresses": 493,
+      "unspent_exposed_addresses": 93
+    }
+  ],
+  "balance_tiers": [
+    {
+      "tier_btc": "0.002-0.01",
+      "addresses": 1059391,
+      "address_share_pct": 43.395,
+      "balance_btc": 4983.48048301,
+      "btc_share_pct": 0.0776
+    },
+    {
+      "tier_btc": "0.01-0.1",
+      "addresses": 851478,
+      "address_share_pct": 34.8784,
+      "balance_btc": 29181.00661529,
+      "btc_share_pct": 0.4543
+    },
+    {
+      "tier_btc": "0.1-1",
+      "addresses": 381184,
+      "address_share_pct": 15.6141,
+      "balance_btc": 118822.45993743,
+      "btc_share_pct": 1.8499
+    },
+    {
+      "tier_btc": "1-10",
+      "addresses": 97294,
+      "address_share_pct": 3.9854,
+      "balance_btc": 257048.59720637,
+      "btc_share_pct": 4.0019
+    },
+    {
+      "tier_btc": "10-100",
+      "addresses": 47614,
+      "address_share_pct": 1.9504,
+      "balance_btc": 2061030.10747323,
+      "btc_share_pct": 32.0878
+    },
+    {
+      "tier_btc": "100-1000",
+      "addresses": 3729,
+      "address_share_pct": 0.1527,
+      "balance_btc": 1105921.82563306,
+      "btc_share_pct": 17.2179
+    },
+    {
+      "tier_btc": ">=1000",
+      "addresses": 584,
+      "address_share_pct": 0.0239,
+      "balance_btc": 2846110.87799714,
+      "btc_share_pct": 44.3106
+    }
+  ],
+  "by_first_utxo_year": [
+    {
+      "year": 2009,
+      "full_addresses": 21248,
+      "full_balance_btc": 1065065.99358974,
+      "everyday_addresses_lt_1000_btc": 21248,
+      "everyday_balance_btc": 1065065.99358974,
+      "p2tr_addresses": 0,
+      "p2tr_balance_btc": 0.0,
+      "p2pk_addresses": 21242,
+      "p2pk_balance_btc": 1064892.04085239
+    },
+    {
+      "year": 2010,
+      "full_addresses": 11619,
+      "full_balance_btc": 628036.87329809,
+      "everyday_addresses_lt_1000_btc": 11612,
+      "everyday_balance_btc": 576869.80009406,
+      "p2tr_addresses": 0,
+      "p2tr_balance_btc": 0.0,
+      "p2pk_addresses": 11396,
+      "p2pk_balance_btc": 573269.07881741
+    },
+    {
+      "year": 2011,
+      "full_addresses": 8324,
+      "full_balance_btc": 88836.56206139,
+      "everyday_addresses_lt_1000_btc": 8317,
+      "everyday_balance_btc": 78184.60328586,
+      "p2tr_addresses": 0,
+      "p2tr_balance_btc": 0.0,
+      "p2pk_addresses": 893,
+      "p2pk_balance_btc": 43666.2316803
+    },
+    {
+      "year": 2012,
+      "full_addresses": 13178,
+      "full_balance_btc": 50208.21915543,
+      "everyday_addresses_lt_1000_btc": 13172,
+      "everyday_balance_btc": 40672.59009095,
+      "p2tr_addresses": 0,
+      "p2tr_balance_btc": 0.0,
+      "p2pk_addresses": 200,
+      "p2pk_balance_btc": 9443.29504286
+    },
+    {
+      "year": 2013,
+      "full_addresses": 64488,
+      "full_balance_btc": 73521.25080604,
+      "everyday_addresses_lt_1000_btc": 64482,
+      "everyday_balance_btc": 64175.03307977,
+      "p2tr_addresses": 0,
+      "p2tr_balance_btc": 0.0,
+      "p2pk_addresses": 1643,
+      "p2pk_balance_btc": 2818.26291543
+    },
+    {
+      "year": 2014,
+      "full_addresses": 97295,
+      "full_balance_btc": 56397.11559445,
+      "everyday_addresses_lt_1000_btc": 97289,
+      "everyday_balance_btc": 36991.1981418,
+      "p2tr_addresses": 0,
+      "p2tr_balance_btc": 0.0,
+      "p2pk_addresses": 69,
+      "p2pk_balance_btc": 7.91989532
+    },
+    {
+      "year": 2015,
+      "full_addresses": 116030,
+      "full_balance_btc": 33379.06617001,
+      "everyday_addresses_lt_1000_btc": 116025,
+      "everyday_balance_btc": 26230.4032529,
+      "p2tr_addresses": 0,
+      "p2tr_balance_btc": 0.0,
+      "p2pk_addresses": 21,
+      "p2pk_balance_btc": 0.25248946
+    },
+    {
+      "year": 2016,
+      "full_addresses": 134481,
+      "full_balance_btc": 42648.82297229,
+      "everyday_addresses_lt_1000_btc": 134477,
+      "everyday_balance_btc": 35216.35800937,
+      "p2tr_addresses": 0,
+      "p2tr_balance_btc": 0.0,
+      "p2pk_addresses": 14,
+      "p2pk_balance_btc": 1.24847417
+    },
+    {
+      "year": 2017,
+      "full_addresses": 119488,
+      "full_balance_btc": 99931.2273786,
+      "everyday_addresses_lt_1000_btc": 119477,
+      "everyday_balance_btc": 55579.67331683,
+      "p2tr_addresses": 0,
+      "p2tr_balance_btc": 0.0,
+      "p2pk_addresses": 9,
+      "p2pk_balance_btc": 0.79668071
+    },
+    {
+      "year": 2018,
+      "full_addresses": 73284,
+      "full_balance_btc": 70281.9877051,
+      "everyday_addresses_lt_1000_btc": 73276,
+      "everyday_balance_btc": 40337.41848899,
+      "p2tr_addresses": 0,
+      "p2tr_balance_btc": 0.0,
+      "p2pk_addresses": 7,
+      "p2pk_balance_btc": 18.24528271
+    },
+    {
+      "year": 2019,
+      "full_addresses": 63212,
+      "full_balance_btc": 89217.94317534,
+      "everyday_addresses_lt_1000_btc": 63166,
+      "everyday_balance_btc": 32516.33563029,
+      "p2tr_addresses": 0,
+      "p2tr_balance_btc": 0.0,
+      "p2pk_addresses": 15,
+      "p2pk_balance_btc": 0.34472517
+    },
+    {
+      "year": 2020,
+      "full_addresses": 68144,
+      "full_balance_btc": 106693.02695519,
+      "everyday_addresses_lt_1000_btc": 68132,
+      "everyday_balance_btc": 48921.11597198,
+      "p2tr_addresses": 0,
+      "p2tr_balance_btc": 0.0,
+      "p2pk_addresses": 13,
+      "p2pk_balance_btc": 0.45773326
+    },
+    {
+      "year": 2021,
+      "full_addresses": 131258,
+      "full_balance_btc": 73170.90579334,
+      "everyday_addresses_lt_1000_btc": 131254,
+      "everyday_balance_btc": 65815.03363398,
+      "p2tr_addresses": 444,
+      "p2tr_balance_btc": 235.63067462,
+      "p2pk_addresses": 5,
+      "p2pk_balance_btc": 0.16173171
+    },
+    {
+      "year": 2022,
+      "full_addresses": 135422,
+      "full_balance_btc": 216391.0367293,
+      "everyday_addresses_lt_1000_btc": 135410,
+      "everyday_balance_btc": 80099.13966459,
+      "p2tr_addresses": 10877,
+      "p2tr_balance_btc": 2088.05753195,
+      "p2pk_addresses": 4,
+      "p2pk_balance_btc": 0.01498163
+    },
+    {
+      "year": 2023,
+      "full_addresses": 213030,
+      "full_balance_btc": 442295.56612609,
+      "everyday_addresses_lt_1000_btc": 213007,
+      "everyday_balance_btc": 77582.35911242,
+      "p2tr_addresses": 78029,
+      "p2tr_balance_btc": 6237.46905809,
+      "p2pk_addresses": 0,
+      "p2pk_balance_btc": 0.0
+    },
+    {
+      "year": 2024,
+      "full_addresses": 282134,
+      "full_balance_btc": 460563.4037951,
+      "everyday_addresses_lt_1000_btc": 282043,
+      "everyday_balance_btc": 153332.80631424,
+      "p2tr_addresses": 80611,
+      "p2tr_balance_btc": 28989.47190019,
+      "p2pk_addresses": 1,
+      "p2pk_balance_btc": 0.00387049
+    },
+    {
+      "year": 2025,
+      "full_addresses": 310378,
+      "full_balance_btc": 1008379.44762325,
+      "everyday_addresses_lt_1000_btc": 310294,
+      "everyday_balance_btc": 345783.89714673,
+      "p2tr_addresses": 77714,
+      "p2tr_balance_btc": 40812.14674166,
+      "p2pk_addresses": 2,
+      "p2pk_balance_btc": 0.01441351
+    },
+    {
+      "year": 2026,
+      "full_addresses": 578261,
+      "full_balance_btc": 1818079.90641678,
+      "everyday_addresses_lt_1000_btc": 578009,
+      "everyday_balance_btc": 753613.71852389,
+      "p2tr_addresses": 192992,
+      "p2tr_balance_btc": 95261.17463782,
+      "p2pk_addresses": 2,
+      "p2pk_balance_btc": 0.10341024
+    }
+  ]
+}
