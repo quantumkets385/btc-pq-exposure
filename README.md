@@ -76,6 +76,10 @@ go run ./cmd/btc-pq-exposure -addr bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4 -s
 go run ./cmd/btc-pq-exposure -script 4104678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5fac -json
 ```
 
+## Ongoing Notes
+
+Live field notes, updated chain measurements, and follow-up Bitcoin post-quantum experiments are posted first on X at [@quantum_ket](https://x.com/quantum_ket).
+
 ## License
 
 MIT.
